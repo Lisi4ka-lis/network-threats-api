@@ -1,0 +1,24 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.lock.json
+*.cache
+*.tmp
+*.log
+*.db-journal
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# Docker
+*.db
+*.mdf
+*.ldf
+
+# Build results
+[Dd]ebug/
+[Rr]elease/

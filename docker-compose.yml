@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  network-threats-api:
+    build: .
+    container_name: network-threats-api
+    ports:
+      - "8065:8080"
+    volumes:
+      # Монтируем папку с БД, чтобы данные сохранялись между перезапусками
+      - ./data:/app/data
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ConnectionStrings__DefaultConnection=Data Source=/app/data/threats.db
+    restart: unless-stopped
